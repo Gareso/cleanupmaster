@@ -25,6 +25,7 @@
     * [- Copy / Paste Shape States](features-other.md#copy)
     * [- Tweak Path](features-other.md#tweak)
     * [- Collapse Points](features-other.md#collapse)
+    * [- Spherify](features-other.md#spherify)
     * [- Add Keyframes](features-other.md#key)
     * [- Delete Points - Keep Animation](features-other.md#delete)
     * [- Create Masks from Paths](features-other.md#masks)

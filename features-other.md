@@ -204,6 +204,37 @@ Align points precisely on top of each other, or straighten them into a line. Wor
 ```
 
 ---
+<h4  id="spherify" style="display: flex; align-items: center; gap: 10px;">
+  <img src="assets/bt-spherify.svg" width="50" style="max-width: 50px;" />
+  <span>Spherify</span>
+</h4>
+Turn hand-drawn curves into perfect ellipses, circles and arcs. Select the points and Spherify works out whether they form a full ellipse or an arc. Works on both shape paths and mask paths (when **Affect Masks** is enabled).
+<br>
+<br>
+
+**How it decides:**
+- **Full ellipse:** when every point of a closed path is selected, when the points wrap most of the way around, or when the first and last points meet (an open path drawn back to its start). The ellipse stays centered on your shape and keeps its proportions and angle.
+- **Arc:** any other run of points. The first and last selected points stay exactly where they are, so the arc connects seamlessly to the rest of the path.
+- **Straight line:** if the points are closer to a straight line than to any arc, they are lined up instead.
+<br>
+
+Points slide onto the curve at their nearest spot, keeping your spacing, and get exact arc handles, so the result is a true ellipse or arc rather than an approximation.
+<br>
+<br>
+
+| Modifier | Function | Action |
+| -------- | :------: | ------ |
+|     -     |  Spherify       |   Puts the selected points on a perfect ellipse or elliptical arc that follows them as closely as possible.     |
+|     SHIFT     |  Perfect circle      |  Perfect circle or circular arc instead of an ellipse.     |
+|     CMD/CTRL     |  Even spacing      |  Spaces the points evenly along the ellipse or arc. Combine with SHIFT for an evenly spaced circle.      |
+
+```
+💡 TIP: Select just the points that should form the arc. With only a few points, Spherify uses a circular arc, which is the most predictable shape.
+```
+
+<div class="alert-note"> ⚠️ If the path has keyframes, Spherify adds a keyframe at the current time. A path without keyframes simply gets the new shape. </div>
+
+---
 <h4  id="key" style="display: flex; align-items: center; gap: 10px;">
   <img src="assets/bt-key.svg" width="50" style="max-width: 50px;" />
   <span>Add Keyframes</span>

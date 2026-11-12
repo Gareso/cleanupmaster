@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 88 78">
+  <defs>
+    <style>
+      .st0 {
+        fill: #1d1d1d;
+        stroke: #4b4b4b;
+        stroke-miterlimit: 10;
+        stroke-width: 2.5px;
+      }
+
+      .st1 {
+        fill: #d3d3d3;
+      }
+
+      .st2 {
+        fill: none;
+        stroke: #d3d3d3;
+        stroke-width: 2.2px;
+      }
+
+      .st3 {
+        fill: #1d1d1d;
+        stroke: #d3d3d3;
+        stroke-width: 1.8px;
+      }
+
+      .st4 {
+        fill: none;
+        stroke: #d3d3d3;
+        stroke-width: 1.4px;
+      }
+    </style>
+  </defs>
+  <rect class="st0" x="7.18" y="7.95" width="74.63" height="62.1" rx="14.01" ry="14.01"/>
+  <circle class="st2" cx="44" cy="41.5" r="15"/>
+  <line class="st4" x1="29" y1="26.5" x2="59" y2="26.5"/>
+  <circle class="st1" cx="29" cy="26.5" r="2.6"/>
+  <circle class="st1" cx="59" cy="26.5" r="2.6"/>
+  <rect class="st3" x="40.6" y="23.1" width="6.8" height="6.8"/>
+  <rect class="st3" x="55.6" y="38.1" width="6.8" height="6.8"/>
+  <rect class="st3" x="40.6" y="53.1" width="6.8" height="6.8"/>
+  <rect class="st3" x="25.6" y="38.1" width="6.8" height="6.8"/>
+</svg>
