@@ -12,7 +12,7 @@
 ## Settings
 
 <img
-  src="assets/settings_updated_2.png"
+  src="assets/settings_updated_4.png"
   alt="Settings Panel"
   width="100%"
   style="max-width:400px; height:auto; align: center;"

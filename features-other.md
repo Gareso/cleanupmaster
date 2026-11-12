@@ -204,11 +204,11 @@ Align points precisely on top of each other, or straighten them into a line. Wor
 ```
 
 ---
-<h4  id="spherify" style="display: flex; align-items: center; gap: 10px;">
-  <img src="assets/bt-spherify.svg" width="50" style="max-width: 50px;" />
-  <span>Spherify</span>
+<h4  id="fitarc" style="display: flex; align-items: center; gap: 10px;">
+  <img src="assets/bt-fitarc.svg" width="50" style="max-width: 50px;" />
+  <span>Fit to Arc / Circle</span>
 </h4>
-Turn hand-drawn curves into perfect ellipses, circles and arcs. Select the points and Spherify works out whether they form a full ellipse or an arc. Works on both shape paths and mask paths (when **Affect Masks** is enabled).
+Turn hand-drawn curves into perfect ellipses, circles and arcs. Select the points and the tool works out whether they form a full ellipse or an arc. Works on both shape paths and mask paths (when **Affect Masks** is enabled).
 <br>
 <br>
 
@@ -224,15 +224,15 @@ Points slide onto the curve at their nearest spot, keeping your spacing, and get
 
 | Modifier | Function | Action |
 | -------- | :------: | ------ |
-|     -     |  Spherify       |   Puts the selected points on a perfect ellipse or elliptical arc that follows them as closely as possible.     |
+|     -     |  Fit to Arc       |   Puts the selected points on a perfect ellipse or elliptical arc that follows them as closely as possible.     |
 |     SHIFT     |  Perfect circle      |  Perfect circle or circular arc instead of an ellipse.     |
 |     CMD/CTRL     |  Even spacing      |  Spaces the points evenly along the ellipse or arc. Combine with SHIFT for an evenly spaced circle.      |
 
 ```
-💡 TIP: Select just the points that should form the arc. With only a few points, Spherify uses a circular arc, which is the most predictable shape.
+💡 TIP: Select just the points that should form the arc. With only a few points, the tool uses a circular arc, which is the most predictable shape.
 ```
 
-<div class="alert-note"> ⚠️ If the path has keyframes, Spherify adds a keyframe at the current time. A path without keyframes simply gets the new shape. </div>
+<div class="alert-note"> ⚠️ If the path has keyframes, the tool adds a keyframe at the current time. A path without keyframes simply gets the new shape. </div>
 
 ---
 <h4  id="key" style="display: flex; align-items: center; gap: 10px;">
@@ -251,7 +251,7 @@ Add keyframes to path properties. Works across all selected shape layers simulta
 ---
 <h4  id="delete" style="display: flex; align-items: center; gap: 10px;">
   <img src="assets/bt-delete.svg" width="50" style="max-width: 50px;" />
-  <span>Delete Points (keeping animation)</span>
+  <span>Delete Points / Simplify, Keep Animation</span>
 </h4>
 <img
   src="assets/gifs/delete.gif"
@@ -273,6 +273,16 @@ If you are familiar with shape layers in After Effects you probably know that de
 2. Press the button
 3. That's it!
 <br>
+<br>
+
+| Modifier | Function | Action |
+| -------- | :------: | ------ |
+|     -     |  Delete Points       |   Deletes the selected points from the current frame, keeping the rest of the animation.     |
+|     CMD/CTRL     |  Simplify      |  Opens a slider that removes points from the current frame while keeping its shape as close as possible, with a live preview in the viewer. Drag left for no simplification, right for the fewest points, then click Apply. Works on the selected points (two or more), or on the whole path.     |
+
+```
+💡 TIP: Simplify is a quick way to clean up a frame that was drawn with too many points. Apply is a single undo step, and Cancel leaves no trace.
+```
 <br>
 
 **⚠️ Important:**

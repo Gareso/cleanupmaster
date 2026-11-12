@@ -3,6 +3,30 @@
 
 ---
 
+### v1.4.1 - November 2026
+
+<h3 style="color:#e94934">ADDED</h3>
+
+<strong>:: FIT TO ARC / CIRCLE ::</strong>
+
+- New tool: puts the selected points on a perfect ellipse or arc, with exact arc handles. Arc ends stay where they are. SHIFT makes a circle or circular arc, CMD/CTRL spaces the points evenly.
+
+<strong>:: DELETE POINTS - SIMPLIFY ::</strong>
+
+- CMD/CTRL opens a slider that removes points from the current frame while keeping its shape, with a live preview in the viewer. Apply is a single undo step.
+
+<h3 style="color:#e94934">IMPROVED</h3>
+
+- **Delete Points:** works on paths linked with Points Follow Nulls. The deleted points' Nulls are removed and the remaining points stay linked.
+- **Delete Points:** no longer adds keyframes to paths that aren't animated.
+
+<h3 style="color:#e94934">FIXED</h3>
+
+- The Other Tools panel no longer shows up empty when all its tools are turned off in Settings.
+- Horizontal layout: panels turned off in Settings no longer leave a gap, and the remaining buttons stretch to fill the panel.
+
+---
+
 ### v1.4.0 - November 2026
 
 <h3 style="color:#e94934">ADDED</h3>

@@ -40,10 +40,11 @@
 5. **Copy / Paste Shape States**
 6. **Tweak Path**
 7. **Collapse Points**
-8. **Add Keyframes**
-9. **Delete Points (Keeping Animation)**
-10. **Create Masks from Paths**
-11. **Create Clipping Mask**
-12. **Create Shade Group**
-13. **Zero Transforms**
-14. **Remove Expressions**
+8. **Fit to Arc / Circle**
+9. **Add Keyframes**
+10. **Delete Points / Simplify, Keep Animation**
+11. **Create Masks from Paths**
+12. **Create Clipping Mask**
+13. **Create Shade Group**
+14. **Zero Transforms**
+15. **Remove Expressions**
