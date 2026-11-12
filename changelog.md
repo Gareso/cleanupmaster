@@ -19,6 +19,7 @@
 
 - **Delete Points:** works on paths linked with Points Follow Nulls. The deleted points' Nulls are removed and the remaining points stay linked.
 - **Delete Points:** no longer adds keyframes to paths that aren't animated.
+- **Points Follow Nulls:** handle Nulls added to points that are already linked now sit right under their point's Null, like when creating them with handles from the start.
 
 <h3 style="color:#e94934">FIXED</h3>
 
