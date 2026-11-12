@@ -11,6 +11,10 @@
 
 - New tool: puts the selected points on a perfect ellipse or arc, with exact arc handles. Arc ends stay where they are. SHIFT makes a circle or circular arc, CMD/CTRL spaces the points evenly.
 
+<strong>:: POINTS FOLLOW NULLS - GROUP NULLS ::</strong>
+
+- Click with two or more of its Nulls selected to group them under a new Null at their center, to move, rotate and scale them together. Shape Layer group Nulls show a G. OPT/ALT with a group Null selected removes just the group, leaving the path as it is.
+
 <strong>:: DELETE POINTS - SIMPLIFY ::</strong>
 
 - CMD/CTRL opens a slider that removes points from the current frame while keeping its shape, with a live preview in the viewer. Apply is a single undo step.

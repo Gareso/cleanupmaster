@@ -58,15 +58,18 @@ Pins each selected point to a new Null. **Only those points follow**; the rest o
 - The Null also controls the point's handles: they rotate and scale with it (negative scale inverts them).
 - A **Point Index** slider lets you re-target the Null if points change. Delete the Null to free the point.
 - Works on mask paths too (with **Affect Masks** on).
+- **Group Nulls:** select two or more of the Nulls and click to put them under a new Null at their center. Move, rotate or scale that one Null to move them all together. Group Nulls can be grouped again, and with Shape Layer controls they show a **G**.
+- **Delete Points / Simplify** work on linked paths too (in edit mode): the deleted points' Nulls are removed and the rest stay linked.
 
 > ⚠️ **Linked paths can't be edited directly.** Use **[Edit mode](#editmode)**.
 
 | Modifier       | Function | Action                       |
 | ------------- | :--------: | --------------------------- |
-| -      |    Link points   | Select points and click. |
+| -      |    Link points   | **Points selected:** click to pin them to new Nulls. |
+| -      |    Group Nulls   | **Nulls selected:** click to group them under a new Null at their center. |
 | CMD/CTRL |  Handle Nulls  | Adds In/Out Nulls to control the handles directly. With a point's Null selected, adds or removes its handle Nulls (no edit mode needed). The handles stay where they are. |
 | SHIFT |  Edit mode  | See **[below](#editmode)**. |
-| OPT/ALT |  Remove  | Removes the selected links (or all links on a selected path/layer). Points go back to their own animation. |
+| OPT/ALT |  Remove  | Removes the selected links (or all links on a selected path/layer). Points go back to their own animation. With a group Null selected, removes just the group: its Nulls and the path stay exactly as they are. |
 | SHIFT + OPT/ALT |  Remove, keep positions  | Same, but keeps the points where the Nulls hold them at existing keyframes. |
 
 <h5 id="editmode" style="display: flex; align-items: center; gap: 12px; margin-top: 28px; font-size: 1.1em;">
