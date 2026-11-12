@@ -9,7 +9,7 @@
 
 <strong>:: FIT TO ARC / CIRCLE ::</strong>
 
-- New tool: puts the selected points on a perfect ellipse or arc, with exact arc handles. Arc ends stay where they are. SHIFT makes a circle or circular arc, CMD/CTRL spaces the points evenly.
+- New tool: puts the selected points on a perfect ellipse or arc, with exact arc handles. Arc ends stay where they are. SHIFT makes a perfect circle or circular arc with evenly spaced points.
 
 <strong>:: POINTS FOLLOW NULLS - GROUP NULLS ::</strong>
 

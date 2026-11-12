@@ -225,8 +225,7 @@ Points slide onto the curve at their nearest spot, keeping your spacing, and get
 | Modifier | Function | Action |
 | -------- | :------: | ------ |
 |     -     |  Fit to Arc       |   Puts the selected points on a perfect ellipse or elliptical arc that follows them as closely as possible.     |
-|     SHIFT     |  Perfect circle      |  Perfect circle or circular arc instead of an ellipse.     |
-|     CMD/CTRL     |  Even spacing      |  Spaces the points evenly along the ellipse or arc. Combine with SHIFT for an evenly spaced circle.      |
+|     SHIFT     |  Perfect circle      |  Perfect circle or circular arc instead of an ellipse, with the points spaced evenly along it.     |
 
 ```
 💡 TIP: Select just the points that should form the arc. With only a few points, the tool uses a circular arc, which is the most predictable shape.
