@@ -12,6 +12,7 @@
 
 <h3 style="color:#e94934">FIXED</h3>
 
+- **Clone + Invert Opacity:** OPT/ALT removes every selected inverted opacity pair, not just the first one.
 - **Points Follow Nulls:** works on a mask when all its points are selected, or when the mask is selected in the timeline (it used to ask you to select points).
 
 ---
