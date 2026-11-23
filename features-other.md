@@ -208,7 +208,11 @@ Align points precisely on top of each other, or straighten them into a line. Wor
   <img src="assets/bt-fitarc.svg" width="50" style="max-width: 50px;" />
   <span>Fit to Arc / Circle</span>
 </h4>
-Turn hand-drawn curves into perfect ellipses, circles and arcs. Select the points and the tool works out whether they form a full ellipse or an arc. Works on both shape paths and mask paths (when **Affect Masks** is enabled).
+Turn hand-drawn curves into perfect ellipses, circles and arcs. Select the points and the tool works out whether they form a full ellipse or an arc. Works on both shape paths and mask paths (when **Affect Masks** is enabled), and on motion paths.
+<br>
+<br>
+
+**Motion paths:** select 3 or more spatial keyframes (Position, Anchor Point, or a Point Control) and the keyframes are fitted the same way, getting exact arc tangents. Their timing doesn't change. On 3D layers the arc is fitted in X and Y, and Z stays as it is.
 <br>
 <br>
 
@@ -224,8 +228,8 @@ Points slide onto the curve at their nearest spot, keeping your spacing, and get
 
 | Modifier | Function | Action |
 | -------- | :------: | ------ |
-|     -     |  Fit to Arc       |   Puts the selected points on a perfect ellipse or elliptical arc that follows them as closely as possible.     |
-|     SHIFT     |  Perfect circle      |  Perfect circle or circular arc instead of an ellipse, with the points spaced evenly along it.     |
+|     -     |  Fit to Arc       |   Puts the selected points (or spatial keyframes) on a perfect ellipse or elliptical arc that follows them as closely as possible.     |
+|     SHIFT     |  Perfect circle      |  Perfect circle or circular arc instead of an ellipse, with the points (or keyframes) spaced evenly along it.     |
 
 ```
 💡 TIP: Select just the points that should form the arc. With only a few points, the tool uses a circular arc, which is the most predictable shape.
