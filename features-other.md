@@ -238,13 +238,13 @@ Points slide onto the curve at their nearest spot, keeping your spacing, and get
   <img src="assets/bt-key.svg" width="50" style="max-width: 50px;" />
   <span>Add Keyframes</span>
 </h4>
-Add keyframes to path properties. Works across all selected shape layers simultaneously.
+Add keyframes to path properties and masks. Works across all selected layers simultaneously.
 <br>
 <br>
 
 | Modifier | Function | Action |
 | -------- | :------: | ------ |
-|     -     |  Add keyframes     |   Add a keyframe to selected paths. If no path is selected, adds a keyframe to all paths in the layer. Works on all selected layers at once.    |
+|     -     |  Add keyframes     |   Add a keyframe to selected paths and masks. If nothing is selected, adds a keyframe to all paths in the layer, or to all masks on layers that aren't shape layers (masks need **Affect Masks** on). Works on all selected layers at once.    |
 
 
 ---

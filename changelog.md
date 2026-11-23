@@ -3,6 +3,18 @@
 
 ---
 
+### v1.4.2 - November 2026
+
+<h3 style="color:#e94934">IMPROVED</h3>
+
+- **Add Keyframes:** works on masks too. Selected masks get a keyframe on any layer type, and with nothing selected, layers that aren't shape layers get a keyframe on all their masks (with **Affect Masks** on).
+
+<h3 style="color:#e94934">FIXED</h3>
+
+- **Points Follow Nulls:** works on a mask when all its points are selected, or when the mask is selected in the timeline (it used to ask you to select points).
+
+---
+
 ### v1.4.1 - November 2026
 
 <h3 style="color:#e94934">ADDED</h3>
