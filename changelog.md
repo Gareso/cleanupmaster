@@ -3,7 +3,7 @@
 
 ---
 
-### v1.4.2 - November 2026
+### v1.4.2 - December 2026
 
 <h3 style="color:#e94934">IMPROVED</h3>
 
