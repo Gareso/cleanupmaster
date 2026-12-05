@@ -8,6 +8,7 @@
 <h3 style="color:#e94934">IMPROVED</h3>
 
 - **Fit to Arc / Circle:** works on motion paths. Select 3 or more spatial keyframes (Position, Anchor Point, Point Controls) to put them on a perfect arc or circle with exact arc tangents. SHIFT spaces them evenly.
+- **Control Nulls:** Points Follow Nulls and Nulls Follow Points / Trace Nulls are 60 px by default (sizes you've already set in Settings are kept).
 - **Add Keyframes:** works on masks too. Selected masks get a keyframe on any layer type, and with nothing selected, layers that aren't shape layers get a keyframe on all their masks (with **Affect Masks** on).
 
 <h3 style="color:#e94934">FIXED</h3>
