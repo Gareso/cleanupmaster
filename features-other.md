@@ -184,6 +184,51 @@ Tweak Path lets you make a shape correction on a single frame and automatically 
 
 <div class="alert-note"> ⚠️ If a keyframe in the work area has a different point count than the baseline, the correction may not land as expected. Narrow the work area to exclude it. </div>
 
+```
+💡 TIP: To reshape many baseline points at once, use Distort Points before applying. Tweak Path's Apply applies the open distort first.
+```
+
+---
+<h4  id="distort" style="display: flex; align-items: center; gap: 10px;">
+  <img src="assets/bt-distort.svg" width="50" style="max-width: 50px;" />
+  <span>Distort Points</span>
+</h4>
+Reshape a group of points by dragging the corners of a cage around them, like a free distort. Pull handles out of the cage corners to bend its edges and warp the points along with them. Works on both shape paths and mask paths (when **Affect Masks** is enabled), across several layers at once.
+<br>
+<br>
+
+**How to use:**
+1. Select the points you want to distort in the comp viewer (or select whole paths).
+2. Click the button. An orange cage appears around the selection and the button changes to its Apply state.
+3. Drag the cage corners. The points follow live and stay inside the cage, even when you pull a corner inward.
+4. Click the button again to apply the change to the current frame.
+<br><br>
+
+**Bending the edges:** pull handles out of a cage corner (Convert Vertex tool, or OPT/ALT-drag a corner with the Pen tool) to curve that edge. The points along it bend to follow the curve.
+<br>
+<br>
+
+**Adding cage points:** add points to the cage with the Pen tool for finer control. Each new point stays pinned to its spot on the edge, so you can drag it to push or pull just that part of the shape.
+<br>
+<br>
+
+| Modifier | Function | Action |
+| -------- | :------: | ------ |
+|     -     |  Start / Apply       |   First click creates the cage around the selected points. Second click applies the distortion to the current frame and removes the cage.     |
+|     OPT/ALT (on Apply)     |  Cancel      |   Removes the cage and leaves the paths as they were.     |
+
+Only the selected points move, and no points are added to your paths. The cage layer itself is locked in place: only its path can be edited.
+<br>
+<br>
+
+**With Tweak Path:** Distort Points is a handy way to reshape a [Tweak Path](#tweak) baseline. Register the baseline, use Distort Points to reshape those points, then click **Tweak Path's** Apply button. It applies the open distort first and then carries the change to every keyframe in the work area, in a single undo step. (Applying Distort Points on its own changes only the current frame.)
+
+```
+💡 TIP: Leave the cage untouched and click Apply to back out: nothing is changed and no keyframe is added.
+```
+
+<div class="alert-note"> ⚠️ Only the current frame is changed. If the path has keyframes and there isn't one at the current time, a keyframe is added. Paths that already have an expression are skipped. </div>
+
 ---
 <h4  id="collapse" style="display: flex; align-items: center; gap: 10px;">
   <img src="assets/bt-collapse.svg" width="50" style="max-width: 50px;" />

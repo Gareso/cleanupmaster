@@ -39,12 +39,13 @@
 4. **Clone & Invert Opacity**
 5. **Copy / Paste Shape States**
 6. **Tweak Path**
-7. **Collapse Points**
-8. **Fit to Arc / Circle**
-9. **Add Keyframes**
-10. **Delete Points / Simplify, Keep Animation**
-11. **Create Masks from Paths**
-12. **Create Clipping Mask**
-13. **Create Shade Group**
-14. **Zero Transforms**
-15. **Remove Expressions**
+7. **Distort Points**
+8. **Collapse Points**
+9. **Fit to Arc / Circle**
+10. **Add Keyframes**
+11. **Delete Points / Simplify, Keep Animation**
+12. **Create Masks from Paths**
+13. **Create Clipping Mask**
+14. **Create Shade Group**
+15. **Zero Transforms**
+16. **Remove Expressions**

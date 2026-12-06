@@ -50,7 +50,7 @@ Features are grouped by section:
 | Section | Features |
 | ------- | -------- |
 | **Main Panels** | Visibility Tools, Linking Tools |
-| **Other Tools - Row 1** | Onion Skin, Isolate Selection, Rename / Group, Inverted Opacity, Copy / Paste Path, Tweak Path, Align Points |
+| **Other Tools - Row 1** | Onion Skin, Isolate Selection, Rename / Group, Inverted Opacity, Copy / Paste Path, Tweak Path, Distort Points, Align Points |
 | **Other Tools - Row 2** | Add Keyframes, Delete Points, Masks, Clipping Mask, Shade Group, Zero Transforms, Remove Expressions |
 
 Rows are hidden automatically when all their buttons are turned off. Click **Reset Defaults** to turn everything back on and restore the default Control Nulls.

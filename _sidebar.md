@@ -24,6 +24,7 @@
     * [- Clone & Invert Opacity](features-other.md#invert)       
     * [- Copy / Paste Shape States](features-other.md#copy)
     * [- Tweak Path](features-other.md#tweak)
+    * [- Distort Points](features-other.md#distort)
     * [- Collapse Points](features-other.md#collapse)
     * [- Fit to Arc / Circle](features-other.md#fitarc)
     * [- Add Keyframes](features-other.md#key)
