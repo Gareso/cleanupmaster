@@ -15,6 +15,10 @@
 
 - New tool: unites two or more selected paths (or masks) on one layer into a single path, like Pathfinder's Unite, across the whole animation. The result keeps a keyframe at every source keyframe, with its ease, and gets extra keyframes only where the in-between frames would drift from the true shape. It checks every frame first. On frames where the paths come apart, shapes that still overlap keep being combined, and shapes that don't overlap or are outside the comp view are left out (if that still leaves a choice, the topmost wins) and tells you which frames those are before anything changes. Gaps the paths enclose between them are filled in, and those frames are listed too. The first selected path keeps its fill and stroke. The originals are deleted by default; turn off "Combine Paths: delete the original paths" in Settings to keep them, hidden, instead. Rectangles, ellipses and polystars can be combined too (the result is an editable path). Open paths are combined as if closed by a straight line from their last point to their first. Paths that cross themselves work too. Copies made by other tools (inverted opacity clones, clipping mask copies) are ignored in the selection. Anything that would stop working is listed before anything changes, and deleted if you continue: inverted opacity pairs (the originals get their opacity back), clipping masks, the Shade Group clone and Masks from Paths masks. Onion Skin is re-pointed if layers above it are deleted. The same question also lists other expressions that read a deleted path, and modifiers (Trim Paths, Offset Paths and so on) that the combine does not take into account. It does not start while Distort Points or Tweak Path is active.
 
+<h3 style="color:#e94934">CHANGED</h3>
+
+- **Zero Transforms:** the button is off by default on new installs. Turn it on in Settings. Settings you've already saved are kept.
+
 ---
 
 ### v1.4.2 - December 2026
