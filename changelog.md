@@ -9,7 +9,7 @@
 
 <strong>:: DISTORT POINTS ::</strong>
 
-- New tool: puts an orange cage around the selected points (or paths, masks too, across layers). Drag its corners and the points follow live, staying inside the cage even when you pull a corner in. Pull handles out of the corners (Convert Vertex, or OPT/ALT-drag with the Pen tool) to bend its edges and warp the shape, and add points to the cage for finer control: each one stays pinned to its spot on the edge. Click again to apply it to the current frame (a keyframe is added if there isn't one), or OPT/ALT-click to cancel. Only the selected points move and no points are added, so you can use it to reshape a Tweak Path baseline: Tweak Path's Apply applies the open distort first, then carries it to the other keyframes.
+- New tool: puts an orange cage around the selected points (or paths, masks too, across layers). Drag its corners and the points follow live, staying inside the cage even when you pull a corner in. Pull handles out of the corners (Convert Vertex, or OPT/ALT-drag with the Pen tool) to bend its edges and warp the shape, and add points to the cage for finer control: each one stays pinned to its spot on the edge. Click again to apply it to the current frame (a keyframe is added if there isn't one), or OPT/ALT-click to cancel. Only the selected points move and no points are added, so you can use it to reshape a Tweak Path baseline: Tweak Path's Apply applies the open distort first, then carries it to the other keyframes. Paths inside inverted opacity clones are ignored in the selection.
 
 <strong>:: COMBINE PATHS ::</strong>
 
