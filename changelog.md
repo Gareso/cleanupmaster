@@ -3,6 +3,16 @@
 
 ---
 
+### v1.5.0 - December 2026
+
+<h3 style="color:#e94934">ADDED</h3>
+
+<strong>:: PERSPECTIVE DISTORT ::</strong>
+
+- New tool: puts an orange cage around the selected points (or paths, masks too, across layers). Drag its corners and the points follow live, staying inside the cage even when you pull a corner in. Click again to apply it to the current frame (a keyframe is added if there isn't one), or OPT/ALT-click to cancel. Only the selected points move and no points are added, so you can use it to reshape a Tweak Path baseline before applying.
+
+---
+
 ### v1.4.2 - December 2026
 
 <h3 style="color:#e94934">IMPROVED</h3>
