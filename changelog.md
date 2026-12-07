@@ -21,6 +21,7 @@
 - **Buttons turned off in Settings:** the remaining buttons stay evenly spaced, right away, without resizing the panel.
 - **Settings:** the Masks option is now labeled "Create Masks from Paths", like the button.
 - **Fit to Arc / Circle:** messages name the shape group instead of "Path 1".
+- **Points Follow Nulls:** the handles can be scaled separately: the Null's X scale sets the In handle and its Y scale the Out handle (unlink the scale). A uniform scale works as before. Removing handle Nulls from a scaled Null always works now: the handles stay put and its current scale becomes their rest scale (a "Handle Rest Scale" effect on the Null).
 
 <h3 style="color:#e94934">CHANGED</h3>
 

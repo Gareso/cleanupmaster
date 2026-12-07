@@ -55,7 +55,7 @@ This button has double function:
 
 Pins each selected point to a new Null. **Only those points follow**; the rest of the path keeps its animation.
 
-- The Null also controls the point's handles: they rotate and scale with it (negative scale inverts them).
+- The Null also controls the point's handles: they rotate and scale with it (negative scale inverts them). Its X scale sets the In handle and its Y scale the Out handle, so unlink the scale to change one side only.
 - A **Point Index** slider lets you re-target the Null if points change. Delete the Null to free the point.
 - Works on mask paths too (with **Affect Masks** on): select some of its points, all of them, or the mask in the timeline.
 - **Group Nulls:** select two or more of the Nulls and click to put them under a new Null at their center. Move, rotate or scale that one Null to move them all together. Group Nulls can be grouped again, and with Shape Layer controls they show a **G**.
