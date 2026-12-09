@@ -275,6 +275,7 @@ Points slide onto the curve at their nearest spot, keeping your spacing, and get
 | -------- | :------: | ------ |
 |     -     |  Fit to Arc       |   Puts the selected points (or spatial keyframes) on a perfect ellipse or elliptical arc that follows them as closely as possible.     |
 |     SHIFT     |  Perfect circle      |  Perfect circle or circular arc instead of an ellipse, with the points (or keyframes) spaced evenly along it.     |
+|     CMD/CTRL     |  Keep end tangents      |  A perfect circular arc that leaves the first point in the direction the path comes in and reaches the last one in the direction it goes out, so it continues the path smoothly with no bulge. To make that possible, one end point slides along its own line (like a fillet), so the path outside the selection keeps its direction. The points between keep their spacing (add SHIFT to space them evenly). Two points (or two spatial keyframes) are enough.     |
 
 ```
 💡 TIP: Select just the points that should form the arc. With only a few points, the tool uses a circular arc, which is the most predictable shape.
