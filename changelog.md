@@ -24,6 +24,10 @@
 - **Tooltips:** a blank line now separates each button's description from its modifier keys.
 - **Points Follow Nulls:** the handles can be scaled separately: the Null's X scale sets the In handle and its Y scale the Out handle (unlink the scale). A uniform scale works as before. Removing handle Nulls from a scaled Null always works now: the handles stay put and its current scale becomes their rest scale (a "Handle Rest Scale" effect on the Null).
 
+<h3 style="color:#e94934">FIXED</h3>
+
+- **Simplify (Delete Points, CMD/CTRL):** works when every point of the path is selected.
+
 <h3 style="color:#e94934">CHANGED</h3>
 
 - **Zero Transforms:** the button is off by default on new installs. Turn it on in Settings. Settings you've already saved are kept.
