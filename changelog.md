@@ -32,7 +32,7 @@
 
 <h3 style="color:#e94934">CHANGED</h3>
 
-- **Zero Transforms:** the button is off by default on new installs. Turn it on in Settings. Settings you've already saved are kept.
+- **Zero Transforms:** the button is off by default on new installs, and Reset Defaults in Settings turns it off too. Turn it on in Settings. Settings you've already saved are kept.
 
 ---
 
