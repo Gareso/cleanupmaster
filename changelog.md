@@ -22,6 +22,7 @@
 - **Other Tools:** one section in Settings instead of Row 1 and Row 2. Up to 6 buttons on sit on one row; more are split evenly over two rows, the top row getting the extra one when the count is odd.
 - **Settings:** the Masks option is now labeled "Create Masks from Paths", like the button.
 - **Fit to Arc / Circle:** messages name the shape group instead of "Path 1". New CMD/CTRL modifier keeps the end points' tangents: a perfect arc that continues the path coming in and going out, with no bulge. To make that possible, one end point slides along its own line (like a fillet). The points between keep their spacing (add SHIFT to space them evenly). Two points are enough.
+- **Tweak Path:** the "baseline registered" and "baseline cleared" messages open in a dark Cleanup Master window instead of the system alert, so there's no alert sound on Windows.
 - **Tooltips:** a blank line now separates each button's description from its modifier keys.
 - **Points Follow Nulls:** the handles can be scaled separately: the Null's X scale sets the In handle and its Y scale the Out handle (unlink the scale). A uniform scale works as before. Removing handle Nulls from a scaled Null always works now: the handles stay put and its current scale becomes their rest scale (a "Handle Rest Scale" effect on the Null).
 
