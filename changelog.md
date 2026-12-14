@@ -9,7 +9,7 @@
 
 <strong>:: DISTORT POINTS ::</strong>
 
-- New tool: puts an orange cage around the selected points (or paths, masks too, across layers). Drag its corners and the points follow live, staying inside the cage even when you pull a corner in. Pull handles out of the corners (Convert Vertex, or OPT/ALT-drag with the Pen tool) to bend its edges and warp the shape, and add points to the cage for finer control: each one stays pinned to its spot on the edge. Click again to apply it to the current frame (a keyframe is added if there isn't one), or OPT/ALT-click to cancel. Only the selected points move and no points are added, so you can use it to reshape a Tweak Path baseline: Tweak Path's Apply applies the open distort first, then carries it to the other keyframes. Paths inside inverted opacity clones are ignored in the selection.
+- New tool: puts an orange cage around the selected points (or paths, masks too, across layers). Drag its corners and the points follow live, staying inside the cage even when you pull a corner in. Pull handles out of the corners (Convert Vertex, or OPT/ALT-drag with the Pen tool) to bend its edges and warp the shape, and add points to the cage for finer control: each one stays pinned to its spot on the edge. Click again to apply it to the current frame (a keyframe is added if there isn't one), or OPT/ALT-click to cancel. Only the selected points move and no points are added, so you can use it to reshape a Tweak Path baseline: Tweak Path's Apply applies the open distort first, then carries it to the other keyframes. Paths inside inverted opacity clones are ignored in the selection. Cage points can be deleted: delete a corner and the shape folds onto the new edge, as if the corner had been dragged there (points added on that edge work like any other). If the cage layer is deleted by hand, the paths show a warning and are released the next time the mouse is over the panel.
 
 <strong>:: COMBINE PATHS ::</strong>
 
@@ -27,6 +27,7 @@
 <h3 style="color:#e94934">FIXED</h3>
 
 - **Simplify (Delete Points, CMD/CTRL):** works when every point of the path is selected.
+- **Tweak Path, Distort Points and saved settings:** work on After Effects installs (seen on Windows) where they couldn't read their stored data back.
 
 <h3 style="color:#e94934">CHANGED</h3>
 
