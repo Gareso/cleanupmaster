@@ -212,6 +212,14 @@ Reshape a group of points by dragging the corners of a cage around them, like a 
 <br>
 <br>
 
+**Deleting cage points:** delete any point you added and that edge goes back to a straight line. Delete a corner and the shape folds onto the new edge between its neighbors, as if you had dragged the corner onto it: with three corners left, the cage acts as a triangle. That new edge can be bent and given points like any other.
+<br>
+<br>
+
+**Deleting the cage layer:** if you delete the cage by hand, the paths show an expression error ("the Distort Points cage was deleted") and can't be edited for the moment. Move the mouse over the Cleanup Master panel and they are released, unchanged, or undo the deletion to get the cage back.
+<br>
+<br>
+
 | Modifier | Function | Action |
 | -------- | :------: | ------ |
 |     -     |  Start / Apply       |   First click creates the cage around the selected points. Second click applies the distortion to the current frame and removes the cage.     |
@@ -224,7 +232,7 @@ Only the selected points move, and no points are added to your paths. The cage l
 **With Tweak Path:** Distort Points is a handy way to reshape a [Tweak Path](#tweak) baseline. Register the baseline, use Distort Points to reshape those points, then click **Tweak Path's** Apply button. It applies the open distort first and then carries the change to every keyframe in the work area, in a single undo step. (Applying Distort Points on its own changes only the current frame.)
 
 ```
-💡 TIP: Leave the cage untouched and click Apply to back out: nothing is changed and no keyframe is added.
+💡 TIP: Leave the cage untouched and click Apply to back out: nothing is changed and no keyframe is added. (A deleted corner counts as a change: it folds the shape, so Apply bakes it.)
 ```
 
 <div class="alert-note"> ⚠️ Only the current frame is changed. If the path has keyframes and there isn't one at the current time, a keyframe is added. Paths that already have an expression are skipped. </div>
