@@ -19,6 +19,7 @@
 
 - **Panel layout:** Visibility, Linking and Other Tools have a title with a line instead of a frame, so the panel is more compact. In the narrow (vertical) layout the gaps between them are gone, with lines above and below Linking to keep them apart, and the panel switches to it before any icon gets cropped.
 - **Buttons turned off in Settings:** the remaining buttons stay evenly spaced, right away, without resizing the panel.
+- **Other Tools:** one section in Settings instead of Row 1 and Row 2. Up to 6 buttons on sit on one row; more are split evenly over two rows, the top row getting the extra one when the count is odd.
 - **Settings:** the Masks option is now labeled "Create Masks from Paths", like the button.
 - **Fit to Arc / Circle:** messages name the shape group instead of "Path 1". New CMD/CTRL modifier keeps the end points' tangents: a perfect arc that continues the path coming in and going out, with no bulge. To make that possible, one end point slides along its own line (like a fillet). The points between keep their spacing (add SHIFT to space them evenly). Two points are enough.
 - **Tooltips:** a blank line now separates each button's description from its modifier keys.
