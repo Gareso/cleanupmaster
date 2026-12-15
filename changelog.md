@@ -24,12 +24,16 @@
 - **Fit to Arc / Circle:** messages name the shape group instead of "Path 1". New CMD/CTRL modifier keeps the end points' tangents: a perfect arc that continues the path coming in and going out, with no bulge. To make that possible, one end point slides along its own line (like a fillet). The points between keep their spacing (add SHIFT to space them evenly). Two points are enough.
 - **Tweak Path:** the "baseline registered" and "baseline cleared" messages open in a dark Cleanup Master window instead of the system alert, so there's no alert sound on Windows.
 - **Tooltips:** a blank line now separates each button's description from its modifier keys.
+- **Speed over long sessions:** Combine Paths, Fit to Arc / Circle, Tweak Path, Points Follow Nulls and other tools no longer leave data behind in After Effects' script memory after each use, which made every script slower the longer After Effects stayed open.
+- **Points Follow Nulls edit mode:** entering and leaving it is much faster on paths with many keyframes.
 - **Points Follow Nulls:** the handles can be scaled separately: the Null's X scale sets the In handle and its Y scale the Out handle (unlink the scale). A uniform scale works as before. Removing handle Nulls from a scaled Null always works now: the handles stay put and its current scale becomes their rest scale (a "Handle Rest Scale" effect on the Null).
 
 <h3 style="color:#e94934">FIXED</h3>
 
 - **Simplify (Delete Points, CMD/CTRL):** works when every point of the path is selected.
 - **Tweak Path, Distort Points and saved settings:** work on After Effects installs (seen on Windows) where they couldn't read their stored data back.
+- **Points Follow Nulls edit mode:** points that aren't linked to a Null no longer shift slightly (rounded to 1/16 px) each time you enter and leave edit mode. Leaving it restores the original animation exactly.
+- **Renamer:** renaming a shape or layer that has Points Follow Nulls keeps its points connected to their Nulls (the Nulls are renamed along with it, and the path now follows them).
 
 <h3 style="color:#e94934">CHANGED</h3>
 
