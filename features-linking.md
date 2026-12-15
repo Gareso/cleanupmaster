@@ -84,6 +84,7 @@ Linked paths are locked by an expression: you can't select or edit their points.
 | ------ | --- |
 | **Enter** | Select the path, its layer or any related Null, then **SHIFT-click**. The button switches to its edit-mode icon (above) while any path is paused. |
 | **Edit** | Change the free points as usual. Linked points are still driven by their Nulls: move the Null, not the point. |
+| **Distort** | **[Distort Points](features-other.md#distort)** works here, linked points included: on Apply their Nulls (and handles) move to match. |
 | **Link more points** | Select them and **click** (CMD/CTRL-click for handle Nulls). This links them and exits edit mode. |
 | **Exit** | **SHIFT-click** again, or **click** with nothing selected. |
 

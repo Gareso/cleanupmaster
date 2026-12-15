@@ -230,6 +230,10 @@ Only the selected points move, and no points are added to your paths. The cage l
 <br>
 
 **With Tweak Path:** Distort Points is a handy way to reshape a [Tweak Path](#tweak) baseline. Register the baseline, use Distort Points to reshape those points, then click **Tweak Path's** Apply button. It applies the open distort first and then carries the change to every keyframe in the work area, in a single undo step. (Applying Distort Points on its own changes only the current frame.)
+<br>
+<br>
+
+**With Points Follow Nulls:** a linked path can be distorted in [edit mode](features-linking.md#editmode) (SHIFT-click Points Follow Nulls first). On Apply, the Nulls of the distorted points move too, handles included (their In/Out Handle values, or the handle Nulls), so the shape stays distorted when you leave edit mode. Animated Nulls get a keyframe at the current frame; Nulls without keyframes move for the whole animation, as if you had dragged them. Points Follow Nulls waits until the distort is applied or cancelled.
 
 ```
 💡 TIP: Leave the cage untouched and click Apply to back out: nothing is changed and no keyframe is added. (A deleted corner counts as a change: it folds the shape, so Apply bakes it.)
