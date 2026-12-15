@@ -60,6 +60,7 @@ Pins each selected point to a new Null. **Only those points follow**; the rest o
 - Works on mask paths too (with **Affect Masks** on): select some of its points, all of them, or the mask in the timeline.
 - **Group Nulls:** select two or more of the Nulls and click to put them under a new Null at their center. Move, rotate or scale that one Null to move them all together. Group Nulls can be grouped again, and with Shape Layer controls they show a **G**.
 - **Delete Points / Simplify** work on linked paths too (in edit mode): the deleted points' Nulls are removed and the rest stay linked.
+- **Combine Paths** keeps linked paths linked (in edit mode or not): the Nulls drive the same points of the combined path. Nulls whose point ends up inside the other shapes (on any frame) are listed and deleted.
 
 > ⚠️ **Linked paths can't be edited directly.** Use **[Edit mode](#editmode)**.
 
@@ -83,7 +84,7 @@ Linked paths are locked by an expression: you can't select or edit their points.
 | Action | How |
 | ------ | --- |
 | **Enter** | Select the path, its layer or any related Null, then **SHIFT-click**. The button switches to its edit-mode icon (above) while any path is paused. |
-| **Edit** | Change the free points as usual. Linked points are still driven by their Nulls: move the Null, not the point. |
+| **Edit** | Change the free points as usual (Add Keyframes works too). Linked points are still driven by their Nulls: move the Null, not the point. |
 | **Distort** | **[Distort Points](features-other.md#distort)** works here, linked points included: on Apply their Nulls (and handles) move to match. |
 | **Link more points** | Select them and **click** (CMD/CTRL-click for handle Nulls). This links them and exits edit mode. |
 | **Exit** | **SHIFT-click** again, or **click** with nothing selected. |
