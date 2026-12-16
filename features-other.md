@@ -193,6 +193,16 @@ Tweak Path lets you make a shape correction on a single frame and automatically 
   <img src="assets/bt-distort.svg" width="50" style="max-width: 50px;" />
   <span>Distort Points</span>
 </h4>
+
+<img
+  src="assets/gifs/distort_points.gif"
+  alt="Distort Points"
+  width="100%"
+  style="max-width:550px; height:auto; align: center;"
+/>
+
+<br>
+
 Reshape a group of points by dragging the corners of a cage around them, like a free distort. Pull handles out of the cage corners to bend its edges and warp the points along with them. Works on both shape paths and mask paths (when **Affect Masks** is enabled), across several layers at once.
 <br>
 <br>
@@ -478,6 +488,16 @@ This button has triple function:
   <img src="assets/bt-combine.svg" width="50" style="max-width: 50px;" />
   <span>Combine Paths</span>
 </h4>
+
+<img
+  src="assets/gifs/combine_paths.gif"
+  alt="Combine Paths"
+  width="100%"
+  style="max-width:550px; height:auto; align: center;"
+/>
+
+<br>
+
 Merge two or more paths into one, like Pathfinder's Unite, across the whole animation. Works on shape paths and mask paths (when **Affect Masks** is enabled), on one layer or across several.
 <br>
 <br>
