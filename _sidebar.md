@@ -31,6 +31,7 @@
     * [- Delete Points / Simplify, Keep Animation](features-other.md#delete)
     * [- Create Masks from Paths](features-other.md#masks)
     * [- Create Clipping Mask](features-other.md#clippingmask)
+    * [- Combine Paths](features-other.md#combine)
     * [- Create Shade Group](features-other.md#shade)
     * [- Zero Transforms](features-other.md#zero)
     * [- Remove Expressions](features-other.md#expressions)

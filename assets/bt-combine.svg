@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 88 78">
+  <defs>
+    <style>
+      .st0 {
+        fill: #1d1d1d;
+        stroke: #4b4b4b;
+        stroke-miterlimit: 10;
+        stroke-width: 2.5px;
+      }
+
+      .st1 {
+        fill: none;
+        stroke: #d3d3d3;
+        stroke-width: 1.4px;
+      }
+
+      .st2 {
+        fill: none;
+        stroke: #d3d3d3;
+        stroke-width: 1.2px;
+        stroke-linecap: round;
+        stroke-dasharray: 0.01 1.95;
+      }
+    </style>
+    <!-- the union outline: each shape's edge where it is outside the other one -->
+    <mask id="outCircle" maskUnits="userSpaceOnUse" x="0" y="0" width="88" height="78">
+      <rect x="0" y="0" width="88" height="78" fill="#fff"/>
+      <circle cx="46.9" cy="41.9" r="11.2" fill="#000"/>
+    </mask>
+    <mask id="outSquare" maskUnits="userSpaceOnUse" x="0" y="0" width="88" height="78">
+      <rect x="0" y="0" width="88" height="78" fill="#fff"/>
+      <rect x="30.5" y="25.5" width="17" height="17" fill="#000"/>
+    </mask>
+    <clipPath id="inCircle"><circle cx="46.9" cy="41.9" r="11.2"/></clipPath>
+    <clipPath id="inSquare"><rect x="30.5" y="25.5" width="17" height="17"/></clipPath>
+  </defs>
+  <rect class="st0" x="7.18" y="7.95" width="74.63" height="62.1" rx="14.01" ry="14.01"/>
+  <g transform="translate(44 39) scale(1.2) translate(-44 -39)">
+    <rect class="st1" x="30.5" y="25.5" width="17" height="17" mask="url(#outCircle)"/>
+    <circle class="st1" cx="46.9" cy="41.9" r="11.2" mask="url(#outSquare)"/>
+    <rect class="st2" x="30.5" y="25.5" width="17" height="17" clip-path="url(#inCircle)"/>
+    <circle class="st2" cx="46.9" cy="41.9" r="11.2" clip-path="url(#inSquare)"/>
+  </g>
+</svg>

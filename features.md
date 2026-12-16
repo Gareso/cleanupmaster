@@ -28,7 +28,7 @@
 ### [Other Tools](features-other.md#other-tools)
 <img
   src="assets/UI_othertools.svg"
-  alt="Linking Tools"
+  alt="Other Tools"
   width="100%"
   style="max-width:800px; height:auto; align: center;"
 />
@@ -46,6 +46,7 @@
 11. **Delete Points / Simplify, Keep Animation**
 12. **Create Masks from Paths**
 13. **Create Clipping Mask**
-14. **Create Shade Group**
-15. **Zero Transforms**
-16. **Remove Expressions**
+14. **Combine Paths**
+15. **Create Shade Group**
+16. **Zero Transforms**
+17. **Remove Expressions**

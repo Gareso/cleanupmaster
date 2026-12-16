@@ -12,7 +12,7 @@
 ## Settings
 
 <img
-  src="assets/settings_updated_5.png"
+  src="assets/settings_updated_6.png"
   alt="Settings Panel"
   width="100%"
   style="max-width:400px; height:auto; align: center;"
@@ -29,6 +29,7 @@ At the top of the Settings dialog, a **Tool-wide options** section contains glob
 | Option | Description |
 | ------ | ----------- |
 | ☑ **Affect Masks** | When enabled, all buttons that support masks will also work on mask paths. Uncheck to revert all tools to shape-only behavior. |
+| ☑ **Combine Paths: delete the original paths/layers** | On (default): [Combine Paths](features-other.md#combine) deletes the paths it merged, and layers left empty. Off: they're kept but hidden, and the result goes in a copy of the first path. |
 
 ### Control Nulls
 

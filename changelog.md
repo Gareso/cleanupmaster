@@ -7,39 +7,28 @@
 
 <h3 style="color:#e94934">ADDED</h3>
 
-<strong>:: DISTORT POINTS ::</strong>
-
-- New tool: puts an orange cage around the selected points (or paths, masks too, across layers). Drag its corners and the points follow live, staying inside the cage even when you pull a corner in. Pull handles out of the corners (Convert Vertex, or OPT/ALT-drag with the Pen tool) to bend its edges and warp the shape, and add points to the cage for finer control: each one stays pinned to its spot on the edge. Click again to apply it to the current frame (a keyframe is added if there isn't one), or OPT/ALT-click to cancel. Only the selected points move and no points are added, so you can use it to reshape a Tweak Path baseline: Tweak Path's Apply applies the open distort first, then carries it to the other keyframes. Paths inside inverted opacity clones are ignored in the selection. Cage points can be deleted: delete a corner and the shape folds onto the new edge, as if the corner had been dragged there (points added on that edge work like any other). If the cage layer is deleted by hand, the paths show a warning and are released the next time the mouse is over the panel. Paths linked with Points Follow Nulls can be distorted in edit mode: on Apply, the Nulls of the distorted points (and their handles) move to match, so the shape stays distorted after leaving edit mode.
-
-<strong>:: COMBINE PATHS ::</strong>
-
-- New tool: unites two or more selected paths (or masks) into a single path, like Pathfinder's Unite, across the whole animation. The result keeps a keyframe at every source keyframe, with its ease, and gets extra keyframes only where the in-between frames would drift from the true shape. It checks every frame first. On frames where the paths come apart, shapes that still overlap keep being combined, and shapes that don't overlap or are outside the comp view are left out (if that still leaves a choice, the topmost wins) and tells you which frames those are before anything changes. Gaps the paths enclose between them are filled in, and those frames are listed too. The first selected path keeps its fill and stroke. Only the comp's duration is used: keys outside it are ignored. The originals are deleted by default; turn off "Combine Paths: delete the original paths/layers" in Settings to keep them, hidden, instead. Rectangles, ellipses and polystars can be combined too (the result is an editable path). Open paths are combined as if closed by a straight line from their last point to their first. Paths that cross themselves work too. Works across layers as well: select paths or groups on several layers, or select whole layers to combine everything visible on them. The result goes on the top layer, and each path stays where it was, layer animation included. Layers left empty are deleted; layers parented to them move up to their parent and stay exactly in place. An emptied layer is hidden instead only when it moves and has child layers, or is a track matte. Nulls that follow the combined paths (Nulls Follow Points, Trace Path) are baked to keyframes first (keys only where needed), so they and anything parented to them keep their motion. Other expressions that read a merged path, its group or a removed layer (on any layer, whatever made them) are relinked to the result: the layer, the combined path and its group, with fills, strokes and other items matched by type and order. Any that still show an error afterwards are listed. Layers that are linked copies of a removed layer (every path on them an expression reading it) are removed with it. Across layers, the layers must be 2D. Copies made by other tools (inverted opacity clones, clipping mask copies) are ignored in the selection. Anything that would stop working is listed before anything changes, and deleted if you continue: inverted opacity pairs (the originals get their opacity back), clipping masks, the Shade Group clone and Masks from Paths masks. Onion Skin is re-pointed if layers above it are deleted. The same question also lists other expressions that read a deleted path, and modifiers (Trim Paths, Offset Paths and so on) that the combine does not take into account. Paths linked with Points Follow Nulls (in edit mode or not) stay linked: each Null drives the same point of the combined path (renumbered and renamed to match, expressions that read it updated), and the result stays in edit mode when the source was. Nulls whose point ends up inside the other shapes on any frame are listed and deleted. It does not start while Distort Points or Tweak Path is active.
+- **Distort Points:** new tool. Reshape the selected points with a cage.
+- **Combine Paths:** new tool. Merge paths or masks into one, across the whole animation.
 
 <h3 style="color:#e94934">IMPROVED</h3>
 
-- **Panel layout:** Visibility, Linking and Other Tools have a title with a line instead of a frame, so the panel is more compact. In the narrow (vertical) layout the gaps between them are gone, with lines above and below Linking to keep them apart, and the panel switches to it before any icon gets cropped.
-- **Buttons turned off in Settings:** the remaining buttons stay evenly spaced, right away, without resizing the panel.
-- **Other Tools:** one section in Settings instead of Row 1 and Row 2. Up to 6 buttons on sit on one row; more are split evenly over two rows, the top row getting the extra one when the count is odd.
-- **Settings:** the Masks option is now labeled "Create Masks from Paths", like the button.
-- **Fit to Arc / Circle:** messages name the shape group instead of "Path 1". New CMD/CTRL modifier keeps the end points' tangents: a perfect arc that continues the path coming in and going out, with no bulge. To make that possible, one end point slides along its own line (like a fillet). The points between keep their spacing (add SHIFT to space them evenly). Two points are enough.
-- **Tweak Path:** the "baseline registered" and "baseline cleared" messages open in a dark Cleanup Master window instead of the system alert, so there's no alert sound on Windows.
-- **Tooltips:** a blank line now separates each button's description from its modifier keys.
-- **Speed over long sessions:** Combine Paths, Fit to Arc / Circle, Tweak Path, Points Follow Nulls and other tools no longer leave data behind in After Effects' script memory after each use, which made every script slower the longer After Effects stayed open.
-- **Points Follow Nulls edit mode:** entering and leaving it is much faster on paths with many keyframes.
-- **Points Follow Nulls:** the handles can be scaled separately: the Null's X scale sets the In handle and its Y scale the Out handle (unlink the scale). A uniform scale works as before. Removing handle Nulls from a scaled Null always works now: the handles stay put and its current scale becomes their rest scale (a "Handle Rest Scale" effect on the Null).
+- **Panel:** cleaner, more compact layout.
+- **Fit to Arc / Circle:** CMD/CTRL keeps the end tangents.
+- **Points Follow Nulls:** much faster edit mode; handles can be scaled separately.
+- **Speed:** no more slowdown in long After Effects sessions.
+- **Tooltips and messages:** easier to read.
 
 <h3 style="color:#e94934">FIXED</h3>
 
-- **Simplify (Delete Points, CMD/CTRL):** works when every point of the path is selected.
-- **Tweak Path, Distort Points and saved settings:** work on After Effects installs (seen on Windows) where they couldn't read their stored data back.
-- **Points Follow Nulls edit mode:** points that aren't linked to a Null no longer shift slightly (rounded to 1/16 px) each time you enter and leave edit mode. Leaving it restores the original animation exactly.
-- **Undo names:** Inverted Opacity with SHIFT or CMD/CTRL, and Align Points with zero tangents or align to line, show the right name in Edit > Undo.
-- **Add Keyframes:** works on linked paths in Points Follow Nulls edit mode.
-- **Renamer:** renaming a shape or layer that has Points Follow Nulls keeps its points connected to their Nulls (the Nulls are renamed along with it, and the path now follows them).
+- **Points Follow Nulls edit mode:** points no longer shift; Add Keyframes works in it.
+- **Renamer:** keeps Points Follow Nulls links.
+- **Windows:** Tweak Path, Distort Points and settings work on all installs.
+- **Simplify:** works with every point selected.
+- **Undo names:** fixed for Inverted Opacity and Align Points.
 
 <h3 style="color:#e94934">CHANGED</h3>
 
-- **Zero Transforms:** the button is off by default on new installs, and Reset Defaults in Settings turns it off too. Turn it on in Settings. Settings you've already saved are kept.
+- **Zero Transforms:** off by default.
 
 ---
 

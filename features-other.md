@@ -474,6 +474,54 @@ This button has triple function:
 </span>
 
 ---
+<h4  id="combine" style="display: flex; align-items: center; gap: 10px;">
+  <img src="assets/bt-combine.svg" width="50" style="max-width: 50px;" />
+  <span>Combine Paths</span>
+</h4>
+Merge two or more paths into one, like Pathfinder's Unite, across the whole animation. Works on shape paths and mask paths (when **Affect Masks** is enabled), on one layer or across several.
+<br>
+<br>
+
+**How to use:**
+1. Select the paths or shape groups to combine. Select whole layers to combine everything visible on them.
+2. Click the button. It checks every frame first and tells you what will happen before anything changes.
+3. Confirm, and the selected paths become one path.
+<br><br>
+
+**The result:**
+- Goes in the top selected path, which keeps its fill and stroke. Across layers, it goes on the top layer and each path stays where it was, layer animation included.
+- Keeps a keyframe at every source keyframe, with its ease, plus extra keyframes only where the in-between frames would drift from the true shape (by more than half a pixel).
+- Rectangles, ellipses and polystars become an editable path. Open paths are combined as if closed by a straight line. Paths that cross themselves work too.
+<br>
+
+**Before anything changes**, a question lists:
+- Frames where the paths come apart. Shapes that still overlap keep being combined; the rest are left out on those frames.
+- Gaps enclosed between the paths, which get filled in.
+- Linked items that would stop working (inverted opacity pairs, clipping masks, Shade Group, Masks from Paths). They're removed if you continue.
+- Expressions that read a deleted path, and modifiers (Trim Paths, Offset Paths...) that the combine doesn't take into account.
+<br>
+
+**What stays working:**
+- Nulls that follow the combined paths (Nulls Follow Points, Trace Path) are baked to keyframes, so they and their children keep their motion.
+- Other expressions that read a merged path, its group or a removed layer are relinked to the result. Any that still error are listed.
+- Layers left empty are removed. Layers parented to them move up to their parent and stay in place.
+- **With Points Follow Nulls** (in [edit mode](features-linking.md#editmode) or not): the Nulls drive the same points of the combined path, renumbered and renamed to match. Nulls whose point ends up inside the other shapes are listed and deleted.
+<br>
+
+| Modifier | Function | Action |
+| -------- | :------: | ------ |
+|     -     |  Combine Paths       |   Checks the selected paths, lists what will happen, and combines them into one.     |
+|     Esc (while checking)     |  Cancel      |   Stops the check. Nothing is changed.     |
+
+**Keep the originals:** turn off **Combine Paths: delete the original paths/layers** in [Settings](interface.md) to keep them, hidden, instead of deleting them. The result then goes in a copy of the first path.
+
+```
+💡 TIP: Combine works on the whole comp duration: keyframes outside it are ignored.
+```
+
+<div class="alert-note"> ⚠️ Across layers, the layers must be 2D. It doesn't start while Distort Points or Tweak Path is active. </div>
+
+---
 <h4  id="shade" style="display: flex; align-items: center; gap: 10px;">
   <img src="assets/bt-shade.svg" width="50" style="max-width: 50px;" />
   <span>Create Shade Group</span>
